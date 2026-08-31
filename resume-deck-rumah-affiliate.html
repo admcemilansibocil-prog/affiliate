@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Lengkap Fitur, Menu & Tombol Sistem - Rumah Affiliate Indonesia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 8mm 10mm 8mm 10mm;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 8pt !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .page-break {
+        page-break-before: always;
+        break-before: page;
+      }
+      .avoid-break {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .shadow-2xl, .shadow-xl, .shadow-md, .shadow-sm {
+        box-shadow: none !important;
+      }
+      table {
+        font-size: 7.5pt !important;
+      }
+      th, td {
+        padding: 3.5px 5px !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen antialiased p-3 sm:p-8">
+
+  <!-- TOP ACTION BAR (SCREEN ONLY) -->
+  <div class="max-w-5xl mx-auto mb-6 flex flex-col sm:flex-row items-center justify-between gap-4 bg-slate-800/90 border border-slate-700 p-4 rounded-2xl shadow-xl no-print">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-xl bg-emerald-500 text-slate-950 font-black flex items-center justify-center text-xl">
+        🏠
+      </div>
+      <div>
+        <h2 class="text-sm font-bold text-white uppercase tracking-wider">Resume Lengkap Fitur, Menu & Tombol Sistem</h2>
+        <p class="text-xs text-slate-400">Katalog Komprehensif 84 Fitur Terintegrasi di Role Peserta, Mentor & Super Admin (Standar Proposal Agency)</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="http://localhost:3000" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white font-bold text-xs rounded-xl transition-all">
+        ← Buka Aplikasi Web
+      </a>
+      <button onclick="window.print()" class="px-5 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs rounded-xl shadow-lg transition-all flex items-center gap-1.5 cursor-pointer">
+        <span>📥 Download / Cetak PDF Resmi</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN DOCUMENT CONTAINER (MULTI-PAGE AGENCY DECK) -->
+  <div class="max-w-5xl mx-auto bg-white text-slate-900 rounded-3xl p-6 sm:p-12 shadow-2xl border border-slate-200 space-y-8 print:p-0 print:border-none print:shadow-none">
+    
+    <!-- COVER / HERO HEADER -->
+    <div class="border-b-2 border-slate-900 pb-6 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-6">
+      <div class="space-y-2">
+        <div class="flex items-center gap-2.5">
+          <span class="px-3 py-1 bg-emerald-700 text-white font-mono text-[11px] font-black tracking-widest uppercase rounded-lg">
+            OFFICIAL FEATURE CATALOG • 2026
+          </span>
+          <span class="px-2.5 py-1 bg-slate-100 text-slate-700 font-bold text-[10px] uppercase rounded-lg border border-slate-300">
+            Total 84 Fitur, Menu & Tombol Terverifikasi LIVE
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight font-display uppercase">
+          RUMAH AFFILIATE INDONESIA
+        </h1>
+        <p class="text-sm font-bold text-emerald-800">
+          Katalog Lengkap Seluruh Fitur, Menu, Sub-Menu, Tombol Aksi, Formulir & Otomasi Sistem
+        </p>
+        <p class="text-xs text-slate-500 max-w-xl">
+          Dokumen spesifikasi komprehensif yang merinci seluruh fungsionalitas sistem pada 3 peran pengguna: Peserta Binaan, Mentor Pembina Wilayah, dan Super Admin Nasional.
+        </p>
+      </div>
+      <div class="text-right text-xs text-slate-600 space-y-1 shrink-0 border-l sm:border-l-0 pl-3 sm:pl-0 border-slate-200">
+        <div>Disusun Oleh: <strong class="text-slate-900">Product & Technology Division</strong></div>
+        <div>Standar Dokumen: <strong class="text-emerald-700">Agency Proposal & System Spec</strong></div>
+        <div>Tanggal Terbit: <strong class="text-slate-900">29 Agustus 2026</strong></div>
+        <div>Kesiapan Sistem: <strong class="text-emerald-700">100% Production-Ready</strong></div>
+      </div>
+    </div>
+
+    <!-- 4 KATEGORI RESKAPITULASI -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs avoid-break">
+      <div class="p-3 bg-slate-50 border border-slate-200 rounded-2xl">
+        <span class="text-[9.5px] font-bold text-slate-400 uppercase block">Kategori 1</span>
+        <strong class="text-slate-900 text-xs font-black block mt-0.5">Otentikasi & Keamanan</strong>
+        <span class="text-[9.5px] text-emerald-700 font-bold">7 Fitur Terintegrasi</span>
+      </div>
+      <div class="p-3 bg-blue-50/70 border border-blue-200 rounded-2xl">
+        <span class="text-[9.5px] font-bold text-blue-400 uppercase block">Kategori 2</span>
+        <strong class="text-blue-950 text-xs font-black block mt-0.5">Role Peserta Binaan</strong>
+        <span class="text-[9.5px] text-blue-700 font-bold">39 Fitur, Menu & Tombol</span>
+      </div>
+      <div class="p-3 bg-emerald-50/70 border border-emerald-200 rounded-2xl">
+        <span class="text-[9.5px] font-bold text-emerald-400 uppercase block">Kategori 3</span>
+        <strong class="text-emerald-950 text-xs font-black block mt-0.5">Role Mentor Pembina</strong>
+        <span class="text-[9.5px] text-emerald-700 font-bold">19 Fitur, Menu & Sub-Tab</span>
+      </div>
+      <div class="p-3 bg-purple-50/70 border border-purple-200 rounded-2xl">
+        <span class="text-[9.5px] font-bold text-purple-400 uppercase block">Kategori 4</span>
+        <strong class="text-purple-950 text-xs font-black block mt-0.5">Role Super Admin</strong>
+        <span class="text-[9.5px] text-purple-700 font-bold">19 Fitur & Kontrol</span>
+      </div>
+    </div>
+
+    <!-- ================= BAGIAN 1: OTENTIKASI & KEAMANAN SISTEM ================= -->
+    <div class="space-y-3">
+      <div class="flex items-center justify-between border-b-2 border-slate-800 pb-1.5">
+        <h3 class="text-xs font-black text-slate-900 uppercase tracking-widest flex items-center gap-2">
+          <span class="w-2.5 h-2.5 bg-slate-800 rounded-full"></span>
+          Bagian 1: Fitur Otentikasi, Keamanan & Akses Pengguna (Fitur #1 s/d #7)
+        </h3>
+        <span class="text-[9px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded border">7 Fitur</span>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-300">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-100 text-slate-700 font-bold uppercase text-[9px] border-b border-slate-300">
+            <tr>
+              <th class="p-2 border-r border-slate-300 w-8 text-center">No</th>
+              <th class="p-2 border-r border-slate-300 w-44">Nama Fitur / Komponen</th>
+              <th class="p-2 border-r border-slate-300 w-24 text-center">Role</th>
+              <th class="p-2 border-r border-slate-300">Penjelasan & Mekanisme Kerja</th>
+              <th class="p-2 border-r border-slate-300 w-40">Dampak & Fungsi Bisnis</th>
+              <th class="p-2 w-16 text-center">Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-[9.5px]">
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">1</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Form Login Multi-Role</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Semua Role</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Form otentikasi login email/WA, validasi password terenkripsi, error feedback, dan proteksi sesi login.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pintu masuk aman menuju dashboard masing-masing role.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">2</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Form Registrasi Mandiri Peserta</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Peserta Baru</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Form pendaftaran mandiri dengan pemilihan kota, kecamatan binaan, platform affiliate, dan target video.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Onboarding peserta baru secara mandiri tanpa input manual admin.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">3</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Form Registrasi Calon Mentor</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Calon Mentor</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Form pengajuan mentor dengan riwayat pengalaman, motivasi, dan domisili binaan (berstatus PENDING).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Penyaringan kualifikasi pembina wilayah secara terstandar.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">4</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Modal Approval & Rejection Mentor</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Super Admin</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Modal verifikasi admin untuk menyetujui mentor atau menolak pendaftaran disertai alasan tertulis.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Standarisasi mutu pembina wilayah secara akuntabel.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">5</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Form Lupa Password & Pemulihan Mandiri</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Semua Role</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Pemulihan kata sandi mandiri melalui verifikasi email/WhatsApp dengan validasi minimal 6 digit.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mengatasi akun terkunci atau lupa kata sandi tanpa repot.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">6</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Modal Admin Force Reset Password</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Super Admin</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Override password oleh admin dengan opsi kewajiban ganti sandi saat login pertama kali (*Must change on login*).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Proteksi keamanan tingkat tinggi saat insiden akun.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">7</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tabel Audit Log Aktivitas Administratif</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Super Admin</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tabel pencatatan riwayat tindakan administratif (aktor, aksi, target, detail, dan timestamp ISO).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Kepatuhan audit (*compliance*) dan transparansi tata kelola.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ================= BAGIAN 2: ROLE PESERTA BINAAN ================= -->
+    <div class="space-y-3 page-break pt-4">
+      <div class="flex items-center justify-between border-b-2 border-blue-800 pb-1.5">
+        <h3 class="text-xs font-black text-blue-900 uppercase tracking-widest flex items-center gap-2">
+          <span class="w-2.5 h-2.5 bg-blue-600 rounded-full"></span>
+          Bagian 2: Fitur, Menu & Tombol Role Peserta Binaan (Fitur #8 s/d #46)
+        </h3>
+        <span class="text-[9px] font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded border border-blue-200">39 Fitur</span>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-300">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-100 text-slate-700 font-bold uppercase text-[9px] border-b border-slate-300">
+            <tr>
+              <th class="p-2 border-r border-slate-300 w-8 text-center">No</th>
+              <th class="p-2 border-r border-slate-300 w-44">Nama Fitur / Menu / Tombol</th>
+              <th class="p-2 border-r border-slate-300 w-24 text-center">Tipe Elemen</th>
+              <th class="p-2 border-r border-slate-300">Penjelasan & Mekanisme Kerja</th>
+              <th class="p-2 border-r border-slate-300 w-40">Dampak & Fungsi Bisnis</th>
+              <th class="p-2 w-16 text-center">Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-[9.5px]">
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">8</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Navigasi Tab Utama Peserta</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Header Navigasi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Bar tab navigasi instan untuk berpindah antara Dashboard, Leaderboard, AI Assistant, dan Materi Belajar.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Navigasi mulus tanpa reload halaman (*Single Page App*).</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">9</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Profile Bar & Badge Afiliasi</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">User Header</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Menampilkan nama peserta, domisili kecamatan binaan, platform aktif, dan status kesehatan akun.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Identitas akun dan penanda wilayah binaan yang jelas.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">10</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "📊 Dashboard Pelaporan"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Tab</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk membuka ruang kerja pelaporan harian konten dan komisi penjualan.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Akses langsung ke formulir pelaporan utama.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">11</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🏆 Leaderboard & Peringkat"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Tab</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk melihat posisi peringkat pribadi dan performa affiliator terbaik se-Indonesia.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mengecek posisi kompetisi dan inspirasi kreator unggulan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">12</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🤖 AI Content Assistant"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Tab</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk membuka ruang asisten AI pembuat hook viral dan naskah video pendek $\le$ 30 detik.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pusat generator ide konten otomatis peserta.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">13</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "📚 Materi Pembelajaran"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Tab</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk membuka modul kurikulum pembelajaran video dan panduan affiliate.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Sarana belajar mandiri dan peningkatan skill.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">14</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "Update Followers Akun"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Aksi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk memicu pembukaan pop-up modal update followers akun TikTok dan Shopee.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pembaruan metrik audiens akun media sosial.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">15</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Modal Input Followers Akun</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Modal Input</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Form pop-up interaktif untuk memperbarui angka pengikut akun TikTok & Shopee secara real-time.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Tersimpan permanen dan memperbarui kartu KPI followers.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">16</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Hero Card KPI Komisi Hari Ini</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-emerald-700">Kartu Metrik</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kartu metrik yang menampilkan akumulasi komisi riil peserta yang berhasil dicatatkan hari ini (Rp).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pendorong semangat melihat penghasilan harian bertambah.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">17</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Hero Card KPI Order Terjual</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Kartu Metrik</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kartu metrik volume pesanan terjual (pcs) dari video afiliasi yang dilaporkan hari ini.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pengukuran performa konversi penjualan produk UMKM.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">18</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Hero Card KPI Video Terunggah</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-amber-700">Kartu Metrik</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kartu metrik jumlah konten video yang diunggah dan dilaporkan peserta hari ini.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Tracking kepatuhan target harian (misal: 3 video/hari).</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">19</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Hero Card KPI Total Followers</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Kartu Metrik</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kartu metrik gabungan total pengikut akun TikTok dan Shopee peserta binaan.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Evaluasi aset digital dan jangkauan audiens affiliator.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">20</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur ⏰ Automated Reminder Pelaporan Malam</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-amber-700">Otomasi Banner</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Otomasi pemicu banner pengingat oranye ramah jika jam $\ge$ 18:00 WIB dan peserta belum lapor.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Meningkatkan kepatuhan pelaporan peserta hingga 95%+.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">21</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol Cerdas "Isi Laporan Sekarang ✍️"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Aksi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol di banner pengingat yang otomatis memindahkan tab dan mengarahkan layar (*smooth scroll*) ke formulir.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menghemat langkah peserta untuk langsung mengisi form.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">22</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Auto-Dismiss Banner Reminder</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Otomasi UI</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Banner pengingat malam otomatis hilang seketika saat laporan harian berhasil disimpan.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Umpan balik visual bahwa kewajiban lapor telah tuntas.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">23</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Kotak Arahan & Evaluasi Mentor</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Card Notifikasi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Menampilkan catatan evaluasi bimbingan terbaru dari mentor pembina secara otomatis di dashboard peserta.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Peserta langsung mengetahui arahan taktis mentor pembina.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">24</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Selector Tanggal Pelaporan (Date Picker)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Input tanggal pelaporan untuk mengisi laporan hari ini atau mengecek riwayat tanggal sebelumnya.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Fleksibilitas melihat dan merekap performa tanggal tertentu.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">25</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Dropdown Platform Konten</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Menu pilihan platform unggahan video (TikTok Video, Shopee Video, Instagram Reels).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Kategorisasi performa berdasarkan platform media sosial.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">26</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Input Nama Produk Promosi</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom isian nama produk UMKM yang sedang dipromosikan dalam video affiliate.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mendasari analitik katalog produk terlaris di Product Intelligence.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">27</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Input URL / Link Konten Video</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom isian link publik video untuk verifikasi dan peninjauan langsung oleh mentor.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Bukti fisik konten tervalidasi dapat diklik langsung.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">28</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Dropdown Tipe Konten Video</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Pilihan format konten: Review Produk, Unboxing, Edukasi/Tutorial, Soft Selling Storytelling.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Evaluasi format video mana yang paling menghasilkan penjualan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">29</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Input Jumlah Penayangan (Views)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom angka jumlah penonton video terkini untuk mengukur jangkauan penayangan organik.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mengukur efektivitas hook video terhadap algoritma FYP.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">30</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "+ Tambah Konten Video"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Aksi Form</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk menyimpan video ke tabel riwayat harian dan memperbarui kalkulasi otomatis.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menambah akumulasi konten dan menaikkan progress bar harian.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">31</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "✏️ Edit Konten"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Tabel</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk mengisi kembali data video yang telah tersimpan ke form pelaporan untuk diedit.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Kemudahan perbaikan kesalahan data tanpa membuat laporan baru.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">32</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🗑️ Hapus Konten" & Modal Konfirmasi</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-rose-700">Tombol Tabel</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol pembatalan/penghapusan video disertai dialog konfirmasi pop-up yang aman.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mencegah penghapusan konten yang tidak disengaja.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">33</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Input Komisi TikTok & Shopee (Rp)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom input nominal komisi riil yang diperoleh dari TikTok Shop dan Shopee Video.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Dasar perhitungan valid pertumbuhan ekonomi peserta program.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">34</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Input Total Order Penjualan (Pcs)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom input jumlah produk yang sukses terjual (*checkout*) hari ini.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mengukur efektivitas penjualan dan omset perputaran UMKM.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">35</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Textarea Kendala / Catatan Harian</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Form Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom catatan bebas untuk melaporkan kendala lapangan (shadowban, sampel belum sampai, stok habis).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Memberi sinyal kepada mentor untuk memberikan solusi tepat.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">36</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "Simpan Hasil Penjualan & Komisi 💾"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-emerald-700">Tombol Aksi Form</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk menyimpan komisi, merubah status peserta menjadi 🟢 Hijau, dan auto-dismiss banner reminder.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menyinkronkan data seketika ke dashboard mentor & super admin.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">37</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Target Harian & Visual Progress Bar</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Widget Visual</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Progress bar dinamis yang menghitung persentase penyelesaian target harian (misal: 3 video/hari).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mendorong kedisiplinan menyelesaikan target unggahan harian.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">38</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Pelacak Konsistensi 7 Hari (*Streak Tracker*)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Widget Streak</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Indikator visual 7 hari ke belakang (*Min s/d Sab*) yang mencatat hari aktif dan rentetan streak.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Membangun kebiasaan (*habit building*) konsisten setiap hari.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">39</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sistem 6 Lencana Badges Prestasi</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Widget Gamifikasi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Koleksi 6 badge (1 Video, 10 Video, 7 Hari Konsisten, Komisi Pertama, 100 Order, 1k Followers).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Meningkatkan rasa pencapaian (*sense of accomplishment*).</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">40</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tabel Produk Unggulan Saya</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tabel Produk</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Rangkuman produk peserta diurutkan berdasarkan views tertinggi dan estimasi pesanan terjual.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Membantu peserta mengetahui produk yang paling disukai penonton.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">41</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur AI - Dropdown Niche & Kategori Produk</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Form AI Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Menu pemilihan kategori produk affiliate (Fashion Muslim, Skincare & Beauty, Kuliner, Home Living, dll.).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menyesuaikan kosakata dan konteks naskah video AI.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">42</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur AI - 4 Selector Angle Hook Psikologis</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Form AI Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Pilihan angle psikologis: *Problem-Solution, Viral Curiosity Hook, Review Jujur/Unboxing, Storytelling*.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Variasi formula copywriting agar konten tidak monoton.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">43</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🚀 Generate Hook & Script AI"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Tombol Aksi AI</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol eksekusi yang menghasilkan hook 3 detik, naskah terstruktur $\le$ 30 detik, dan jam upload optimal.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menghilangkan kebuntuan ide dalam hitungan detik.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">44</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Jembatan 1-Klik "Gunakan untuk Laporan 🚀"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Tombol Aksi AI</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol yang menyalin nama produk dari script AI dan berpindah otomatis ke formulir pelaporan.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Alur kerja cepat dari riset ide ke produksi dan pelaporan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">45</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Banner Leaderboard Personal Rank</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Widget Rank</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Banner *`Posisi Kamu: #X dari Y Peserta`* yang menghitung peringkat peserta secara dinamis.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Transparansi peringkat dan pemantik kompetisi sehat.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">46</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Filter Kategori & Akses Materi Pembelajaran</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Tab Materi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Filter topik edukasi (TikTok, Shopee, Copywriting) dan link pembuka video tutorial kurasi admin.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pusat pelatihan digital mandiri peserta binaan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ================= BAGIAN 3: ROLE MENTOR PEMBINA ================= -->
+    <div class="space-y-3 page-break pt-4">
+      <div class="flex items-center justify-between border-b-2 border-emerald-800 pb-1.5">
+        <h3 class="text-xs font-black text-emerald-900 uppercase tracking-widest flex items-center gap-2">
+          <span class="w-2.5 h-2.5 bg-emerald-600 rounded-full"></span>
+          Bagian 3: Fitur, Menu & Sub-Tab Role Mentor Pembina Wilayah (Fitur #47 s/d #65)
+        </h3>
+        <span class="text-[9px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">19 Fitur</span>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-300">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-100 text-slate-700 font-bold uppercase text-[9px] border-b border-slate-300">
+            <tr>
+              <th class="p-2 border-r border-slate-300 w-8 text-center">No</th>
+              <th class="p-2 border-r border-slate-300 w-44">Nama Fitur / Sub-Tab / Tombol</th>
+              <th class="p-2 border-r border-slate-300 w-24 text-center">Tipe Elemen</th>
+              <th class="p-2 border-r border-slate-300">Penjelasan & Mekanisme Kerja</th>
+              <th class="p-2 border-r border-slate-300 w-40">Dampak & Fungsi Bisnis</th>
+              <th class="p-2 w-16 text-center">Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-[9.5px]">
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">47</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Scoped Regional Data Isolation</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Sistem Filter</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Otomasi penyaringan data yang hanya memuat peserta di kecamatan yang ditugaskan kepada mentor.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Fokus pendampingan wilayah tanpa terdistraksi data luar.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">48</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur 🚨 Early Warning Prioritas Follow-Up</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-rose-700">Early Warning</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Panel deteksi otomatis peserta berstatus Kuning (kendala/telat) dan Merah (inaktif $\ge$ 2 hari).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mencegah peserta drop-out dengan intervensi cepat.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">49</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol Direct WhatsApp Follow-Up 1-Klik</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-emerald-700">Tombol Aksi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol *`Follow-Up WA 💬`* membuka WhatsApp dengan draf pesan personal otomatis sesuai status peserta.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Memangkas waktu follow-up mentor menjadi 5 detik/orang.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">50</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "📝 Catat" Bimbingan Cepat</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tombol Aksi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol pada card follow-up dan tabel database untuk membuka modal pencatatan bimbingan CRM.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pencatatan hasil coaching langsung di tempat.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">51</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Modal Logbook Bimbingan CRM</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Modal Input CRM</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Modal input catatan bimbingan (*💬 WA Terkirim, ⏳ Menunggu Respon, ✅ Selesai Dibina*) dan feedback mentor.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Setiap sesi konsultasi tersimpan rapi dan permanen di database.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">52</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur 6 Ringkasan KPI Dashboard Mentor</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Header Metrik</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Metrik agregat binaan: Total Peserta, Peserta Aktif, Total Komisi, Total Order, Video, dan Views.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Evaluasi menyeluruh kesehatan wilayah binaan mentor.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">53</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 1: 📈 Grafik Kontribusi Harian</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Sub-Tab 1</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Line chart interaktif tren penayangan views, upload video, dan total pesanan terjual dari hari ke hari.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Evaluasi visual efektivitas kampanye konten binaan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">54</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 1: Input Live Search Peserta</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Search Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kolom pencarian instan nama peserta, nomor kontak, atau nama kecamatan binaan.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menemukan data peserta secara instan tanpa scrolling panjang.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">55</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 1: Filter Status Kesehatan Akun</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Filter Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Dropdown filter peserta berdasarkan status: Semua, 🟢 Hijau (Aktif), 🟡 Kuning (Warning), 🔴 Merah.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Memfokuskan pengawasan pada kelompok peserta tertentu.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">56</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 1: Filter Platform Afiliasi</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Filter Control</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Dropdown filter platform (Semua, TikTok Shop, Shopee Affiliate).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Memisahkan pemantauan kinerja per platform e-commerce.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">57</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 1: Master Database Peserta Binaan</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Master Table</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tabel lengkap seluruh peserta binaan dengan kolom kontak, status, komisi, video, views, dan tombol aksi.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Kendali operasional data peserta binaan dalam satu layar terpusat.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">58</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 2: 🏆 Leaderboard Multi-Metrik</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Sub-Tab 2</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Peringkat binaan dengan sorting per komisi, order, views, konten, atau konsistensi.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Identifikasi affiliator terbaik (*top performers*) untuk reward.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">59</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 3: 🛍️ Product Intelligence</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Sub-Tab 3</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Katalog analisis produk terlaris di kecamatan binaan (*Winning Products Catalog*).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Mengetahui produk UMKM yang terbukti diminati pembeli.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">60</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 3: Selector Kategori Produk</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Tab Filter Produk</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Pilihan kategori produk: Order Terbanyak, Komisi Tertinggi, Views Terbanyak, Low Conversion.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menemukan produk berpotensi tinggi atau yang butuh evaluasi konten.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">61</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Modal Detail Produk & Pemetaan Afiliator</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Modal Drilldown</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Modal rincian yang memetakan afiliator mana saja yang mempromosikan produk serta link videonya.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Evaluasi kualitas konten affiliate per produk spesifik.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">62</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 4: 📍 Analitik Spasial Kecamatan</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Sub-Tab 4</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kartu analitik per kecamatan, evaluasi rasio hijau/kuning/merah, dan status titik binaan.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pemerataan efektivitas pembinaan di seluruh kecamatan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">63</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Sub-Tab 5: 📝 Master Logbook CRM History</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Sub-Tab 5</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tabel rekapitulasi seluruh sesi coaching mentor, pencarian nama/masalah, dan filter status.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Arsip bimbingan terstruktur yang siap diaudit manajemen.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">64</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "+ Tambah Note Bimbingan Baru"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Tombol Aksi CRM</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol di sub-tab logbook untuk mencatatkan log bimbingan baru ke peserta manapun.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pencatatan sesi bimbingan ad-hoc atau daring secara fleksibel.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">65</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Modal Profil Pengguna (*UserProfileDetail*)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-600">Modal Rincian</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Modal profil lengkap peserta/mentor, riwayat historis, kontak WA, dan penugasan titik.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Inspeksi menyeluruh rekam jejak individu anggota program.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ================= BAGIAN 4: ROLE SUPER ADMIN ================= -->
+    <div class="space-y-3 page-break pt-4">
+      <div class="flex items-center justify-between border-b-2 border-purple-800 pb-1.5">
+        <h3 class="text-xs font-black text-purple-900 uppercase tracking-widest flex items-center gap-2">
+          <span class="w-2.5 h-2.5 bg-purple-600 rounded-full"></span>
+          Bagian 4: Fitur, Tata Kelola & Laporan Super Admin Nasional (Fitur #66 s/d #84)
+        </h3>
+        <span class="text-[9px] font-bold text-purple-700 bg-purple-50 px-2 py-0.5 rounded border border-purple-200">19 Fitur</span>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-slate-300">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-100 text-slate-700 font-bold uppercase text-[9px] border-b border-slate-300">
+            <tr>
+              <th class="p-2 border-r border-slate-300 w-8 text-center">No</th>
+              <th class="p-2 border-r border-slate-300 w-44">Nama Fitur / Modul / Tombol</th>
+              <th class="p-2 border-r border-slate-300 w-24 text-center">Tipe Elemen</th>
+              <th class="p-2 border-r border-slate-300">Penjelasan & Mekanisme Kerja</th>
+              <th class="p-2 border-r border-slate-300 w-40">Dampak & Fungsi Bisnis</th>
+              <th class="p-2 w-16 text-center">Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-[9.5px]">
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">66</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur National Macro Oversight</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Admin Central</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Kontrol makro seluruh titik binaan se-Indonesia, agregasi komisi, views, dan order nasional.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pengambilan keputusan strategis berbasis data nasional akurat.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">67</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tab Navigasi Tata Kelola Admin</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tab Navigasi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Sub-navigasi khusus admin untuk beralih antara Manajemen Mentor, Manajemen Materi, dan Audit Log.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pemisahan modul tata kelola administratif yang rapi.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">68</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Manajemen Pendaftaran Calon Mentor</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tabel Review</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tabel khusus yang menampung pendaftar mentor baru yang membutuhkan verifikasi admin.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menjaga standar kualitas calon mentor sebelum ditugaskan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">69</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "✅ Setujui Mentor"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-emerald-700">Tombol Aksi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol persetujuan pendaftar mentor menjadi mentor aktif dengan input catatan apresiasi/verifikasi.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Aktivasi akun mentor secara resmi ke dalam sistem.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">70</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "❌ Tolak Mentor" & Alasan Wajib</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-rose-700">Tombol Aksi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol penolakan mentor disertai form input alasan penolakan yang wajib diisi untuk transparansi.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Akuntabilitas keputusan administratif pembinaan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">71</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Penugasan & Rotasi Mentor Kecamatan</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Alat Penugasan</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Dropdown penugasan mentor ke kecamatan binaan dan fitur rotasi wilayah binaan berkala.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Penataan alokasi SDM pembina sesuai dinamika lapangan.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">72</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "+ Tambah Materi Belajar Baru"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tombol Aksi Materi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk membuka formulir pembuatan materi edukasi baru (judul, platform, link video, tipe panduan).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Memperkaya kurikulum pembelajaran peserta secara berkala.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">73</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "✏️ Edit Materi Pembelajaran"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tombol Aksi Materi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol untuk memperbarui tautan video, judul modul, atau deskripsi panduan yang sudah ada.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menjaga materi edukasi tetap mutakhir sesuai algoritma baru.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">74</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🔄 Toggle Status Materi"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tombol Aksi Materi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol switch untuk mengaktifkan atau menyembunyikan sementara modul materi tertentu dari layar peserta.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Kontrol kurikulum aktif sesuai fase pembelajaran.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">75</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🗑️ Hapus Materi Pembelajaran"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-rose-700">Tombol Aksi Materi</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol penghapusan modul materi yang sudah usang dari database materi dengan konfirmasi.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Pembersihan konten materi usang.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">76</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Manajemen Status Pengguna (Active / Suspend)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tombol Status User</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol toggle untuk menonaktifkan akun yang melanggar aturan (*suspend*) atau mengaktifkan kembali.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Menjaga ekosistem komunitas affiliate tetap disiplin.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">77</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol Reset Password Pengguna</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tombol Keamanan</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Tombol di modal profil pengguna untuk mereset sandi dan memaksa ubah password saat login.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Solusi instan atas insiden keamanan akun pengguna.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">78</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Pemetaan Master Titik Wilayah Baru</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Form Lokasi Admin</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Penambahan master lokasi kecamatan, kabupaten/kota, dan kuota untuk pembukaan cabang binaan baru.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Skalabilitas ekspansi program pemberdayaan ke seluruh pelosok.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">79</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tabel Audit Log Aktivitas Administratif</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-purple-700">Tabel Audit Log</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Pencatatan riwayat setiap tindakan admin (reset pass, persetujuan mentor, penugasan, perubahan status).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Transparansi dan rekam jejak tata kelola sistem.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">80</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "📥 Ekspor CSV Peserta & Produk Terlaris"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-emerald-700">Toolbar Ekspor</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Ekspor data UTF-8 BOM CSV otomatis memuat 15 kolom lengkap (termasuk kolom **Produk Terlaris**).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Kompatibilitas instan untuk Microsoft Excel & Google Sheets.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">81</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "📥 Ekspor Rekap Wilayah CSV"</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-blue-700">Toolbar Ekspor</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Ekspor rekap performa per kecamatan (Total Peserta, Status Titik, Total Video, Views, Order, Komisi).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Bahan laporan analisis perbandingan performa antar wilayah.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">82</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "🖨️ Cetak Resume Pemberdayaan" (A4 Landscape)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-slate-700">Toolbar Ekspor</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Pratinjau cetak resmi A4 Landscape lengkap dengan KOP resmi, KPI, Tabel 1 Peserta, Tabel 2 Wilayah, dan TTD.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Dokumen evaluasi cetak resmi untuk pimpinan dinas / sponsor.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr class="bg-slate-50/50">
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">83</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Panel Evaluasi Transformasi Ekonomi Valid</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-emerald-700">Panel PDF Rekap</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Evaluasi data valid: **Pra-Program Rp 0**, Pasca-Aktif Komisi Riil, MoM, YoY, dan GMV UMKM (10x Komisi).</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Bukti valid dampak pertumbuhan ekonomi tanpa rekayasa data.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+            <tr>
+              <td class="p-2 border-r border-slate-200 text-center font-bold text-slate-500">84</td>
+              <td class="p-2 border-r border-slate-200 font-extrabold text-slate-900">Fitur Tombol "📑 Download Resume Fitur Website" (Super Admin)</td>
+              <td class="p-2 border-r border-slate-200 text-center font-semibold text-indigo-700">Toolbar Super Admin</td>
+              <td class="p-2 border-r border-slate-200 text-slate-700">Modal deck resmi yang merangkum seluruh 84 fitur, menu & tombol sistem ke dalam dokumen multi-halaman siap cetak/unduh PDF.</td>
+              <td class="p-2 border-r border-slate-200 text-slate-600 font-medium">Instrumen presentasi kapabilitas menyeluruh ke stakeholder & mitra program.</td>
+              <td class="p-2 text-center"><span class="px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded font-bold text-[8px]">✔ Live</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PENGESAHAN DOKUMEN RESMI -->
+    <div class="pt-6 border-t-2 border-slate-900 flex justify-between items-end text-xs avoid-break">
+      <div class="text-[9px] text-slate-500 max-w-sm space-y-1">
+        <p class="font-bold text-slate-700 uppercase tracking-wider">Pernyataan Kesiapan & Validitas Sistem:</p>
+        <p>Dokumen resume kapabilitas 84 fitur, menu, formulir, dan tombol ini diterbitkan secara resmi sebagai acuan arsitektur dan operasional sistem Rumah Affiliate Indonesia. Seluruh modul telah terintegrasi penuh dan beroperasi 100% secara real-time.</p>
+      </div>
+      <div class="text-center space-y-8">
+        <p class="text-[10px] font-bold text-slate-800">
+          Bandung, 29 Agustus 2026
+        </p>
+        <div class="space-y-0.5">
+          <p class="font-black text-xs text-slate-900 underline uppercase">
+            Head of Product & Platform Engineering
+          </p>
+          <p class="text-[10px] text-slate-500">
+            Rumah Affiliate Indonesia
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

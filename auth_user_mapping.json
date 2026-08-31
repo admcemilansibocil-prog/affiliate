@@ -1,0 +1,106 @@
+{
+  "u_admin": {
+    "email": "admin@rumahaffiliate.id",
+    "auth_user_id": "af1f5e8d-c9ce-4187-8d3e-5662b04893b2",
+    "role": "admin",
+    "name": "Super Admin",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "u_mentor1": {
+    "email": "hendra@rumahaffiliate.id",
+    "auth_user_id": "67b3fa8a-06c3-4b2c-bb7f-71740e902ec7",
+    "role": "mentor",
+    "name": "Mentor Hendra Pratama",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "u_mentor2": {
+    "email": "maya@rumahaffiliate.id",
+    "auth_user_id": "ef3d433e-c62f-4057-b8a4-ea4da6250ff9",
+    "role": "mentor",
+    "name": "Mentor Maya Safitri",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "u_mentor_pending": {
+    "email": "rian@gmail.com",
+    "auth_user_id": "9a76e6af-e954-4f8a-9002-a1c9e4002a56",
+    "role": "mentor",
+    "name": "Rian Kurniawan",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "u_mentor_unassigned": {
+    "email": "dewi.anggraeni@gmail.com",
+    "auth_user_id": "71bcbf62-c784-49dd-b85c-066950c1f009",
+    "role": "mentor",
+    "name": "Dewi Anggraeni",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p1": {
+    "email": "budi@gmail.com",
+    "auth_user_id": "4b099276-e81a-4028-b17c-a35df3153b2d",
+    "role": "participant",
+    "name": "Budi Santoso",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p2": {
+    "email": "siti@gmail.com",
+    "auth_user_id": "ce15cbc2-bef8-4c48-be68-55ac50c22017",
+    "role": "participant",
+    "name": "Siti Rahma",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p3": {
+    "email": "andi@gmail.com",
+    "auth_user_id": "462bea52-74f0-4578-a8b3-af9d3dff555a",
+    "role": "participant",
+    "name": "Andi Wijaya",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p4": {
+    "email": "dewi@gmail.com",
+    "auth_user_id": "d8b16399-2013-4f31-8f24-bdebab31ffa0",
+    "role": "participant",
+    "name": "Dewi Lestari",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p5": {
+    "email": "fajar@gmail.com",
+    "auth_user_id": "bec4af50-79cd-491b-b91d-e87fec1c9a52",
+    "role": "participant",
+    "name": "Fajar Nugraha",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p6": {
+    "email": "rina@gmail.com",
+    "auth_user_id": "16c9be72-11dc-48ae-a675-e50e1b6765e0",
+    "role": "participant",
+    "name": "Rina Kusumawati",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "p7": {
+    "email": "rizal@gmail.com",
+    "auth_user_id": "6ebfee95-af6c-42b9-bdbc-bb5770c0c31a",
+    "role": "participant",
+    "name": "Rizal Prasetyo",
+    "is_inactive": false,
+    "status": "CREATED"
+  },
+  "u_inactive_demo": {
+    "email": "joko@gmail.com",
+    "auth_user_id": "ef68e88d-76dd-483a-b5e6-2e629f3740f3",
+    "role": "participant",
+    "name": "Joko (Akun Dinonaktifkan)",
+    "is_inactive": true,
+    "status": "CREATED"
+  }
+}

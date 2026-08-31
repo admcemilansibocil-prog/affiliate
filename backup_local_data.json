@@ -1,0 +1,672 @@
+{
+  "locations": [
+    {
+      "id": "loc_baleendah",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "province": "Jawa Barat"
+    },
+    {
+      "id": "loc_bdgkulon",
+      "district": "Bandung Kulon",
+      "city": "Kota Bandung",
+      "province": "Jawa Barat"
+    },
+    {
+      "id": "loc_coblong",
+      "district": "Coblong",
+      "city": "Kota Bandung",
+      "province": "Jawa Barat"
+    },
+    {
+      "id": "loc_cileunyi",
+      "district": "Cileunyi",
+      "city": "Kab. Bandung",
+      "province": "Jawa Barat"
+    },
+    {
+      "id": "loc_menteng",
+      "district": "Menteng",
+      "city": "Jakarta Pusat",
+      "province": "DKI Jakarta"
+    },
+    {
+      "id": "loc_kebayoran",
+      "district": "Kebayoran Baru",
+      "city": "Jakarta Selatan",
+      "province": "DKI Jakarta"
+    },
+    {
+      "id": "loc_gubeng",
+      "district": "Gubeng",
+      "city": "Kota Surabaya",
+      "province": "Jawa Timur"
+    },
+    {
+      "id": "loc_danurejan",
+      "district": "Danurejan",
+      "city": "Kota Yogyakarta",
+      "province": "DI Yogyakarta"
+    },
+    {
+      "id": "loc_medankota",
+      "district": "Medan Kota",
+      "city": "Kota Medan",
+      "province": "Sumatera Utara"
+    },
+    {
+      "id": "loc_ujungpandang",
+      "district": "Ujung Pandang",
+      "city": "Kota Makassar",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "id": "loc_candisari",
+      "district": "Candisari",
+      "city": "Kota Semarang",
+      "province": "Jawa Tengah"
+    }
+  ],
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Super Admin",
+      "phone": "628111111111",
+      "email": "admin@rumahaffiliate.id",
+      "password": "password123",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-08-01"
+    },
+    {
+      "id": "u_mentor1",
+      "name": "Mentor Hendra Pratama",
+      "phone": "628222222222",
+      "email": "hendra@rumahaffiliate.id",
+      "password": "password123",
+      "role": "mentor",
+      "status": "ACTIVE",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "province": "Jawa Barat",
+      "platform": "TikTok & Shopee",
+      "affiliateExperience": "3 tahun top affiliate TikTok & Shopee dengan omset > 100jt/bln",
+      "mentoringExperience": "Pernah menjadi trainer di komunitas digital marketing Jawa Barat",
+      "mentorReason": "Ingin mendampingi pemula agar dapat mandiri secara finansial melalui affiliate",
+      "approvedAt": "2026-08-01",
+      "approvedBy": "Super Admin",
+      "createdAt": "2026-08-01"
+    },
+    {
+      "id": "u_mentor2",
+      "name": "Mentor Maya Safitri",
+      "phone": "628333333333",
+      "email": "maya@rumahaffiliate.id",
+      "password": "password123",
+      "role": "mentor",
+      "status": "ACTIVE",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "province": "Jawa Barat",
+      "platform": "Shopee",
+      "affiliateExperience": "2 tahun kreator Shopee Video & Live dengan total 50.000 followers",
+      "mentoringExperience": "Mengajar kelas konten kreator Shopee UMKM",
+      "mentorReason": "Membantu ibu rumah tangga dan pemuda memaksimalkan Shopee Affiliate",
+      "approvedAt": "2026-08-01",
+      "approvedBy": "Super Admin",
+      "createdAt": "2026-08-01"
+    },
+    {
+      "id": "u_mentor_pending",
+      "name": "Rian Kurniawan",
+      "phone": "628555555555",
+      "email": "rian@gmail.com",
+      "password": "password123",
+      "role": "mentor",
+      "status": "PENDING",
+      "district": "Menteng",
+      "city": "Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "platform": "TikTok & Shopee",
+      "affiliateExperience": "1.5 tahun aktif membuat konten review teknologi & fashion",
+      "mentoringExperience": "Mentor teman sebaya di kampus dalam pembuatan short video",
+      "mentorReason": "Ingin berkontribusi nyata dalam program pendampingan Rumah Affiliate",
+      "createdAt": "2026-08-25T10:30:00Z"
+    },
+    {
+      "id": "u_mentor_unassigned",
+      "name": "Dewi Anggraeni",
+      "phone": "628666666666",
+      "email": "dewi.anggraeni@gmail.com",
+      "password": "password123",
+      "role": "mentor",
+      "status": "APPROVED_UNASSIGNED",
+      "district": "Gubeng",
+      "city": "Kota Surabaya",
+      "province": "Jawa Timur",
+      "platform": "TikTok",
+      "affiliateExperience": "2 tahun konten kreator kuliner & beauty di TikTok",
+      "mentoringExperience": "Fasilitator pelatihan UMKM Jawa Timur",
+      "mentorReason": "Siap membina peserta baru di wilayah Surabaya dan sekitarnya",
+      "approvedAt": "2026-08-26T08:00:00Z",
+      "approvedBy": "Super Admin",
+      "adminNotes": "Kualifikasi sangat baik, siap ditugaskan saat pembukaan titik baru di Surabaya",
+      "createdAt": "2026-08-24T14:20:00Z"
+    },
+    {
+      "id": "p1",
+      "name": "Budi Santoso",
+      "phone": "6281234567890",
+      "email": "budi@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_baleendah",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "platform": "TikTok & Shopee",
+      "joinedDate": "2026-08-01",
+      "dailyContentTarget": 3,
+      "targetCommission": 5000000,
+      "tiktokFollowers": 2450,
+      "shopeeFollowers": 1580,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-19"
+    },
+    {
+      "id": "p2",
+      "name": "Siti Rahma",
+      "phone": "6281987654321",
+      "email": "siti@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_bdgkulon",
+      "district": "Bandung Kulon",
+      "city": "Kota Bandung",
+      "platform": "Shopee",
+      "joinedDate": "2026-08-03",
+      "dailyContentTarget": 3,
+      "targetCommission": 3500000,
+      "tiktokFollowers": 0,
+      "shopeeFollowers": 1250,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-19"
+    },
+    {
+      "id": "p3",
+      "name": "Andi Wijaya",
+      "phone": "6285712345678",
+      "email": "andi@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_baleendah",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "platform": "TikTok & Shopee",
+      "joinedDate": "2026-08-05",
+      "dailyContentTarget": 3,
+      "targetCommission": 4000000,
+      "tiktokFollowers": 850,
+      "shopeeFollowers": 620,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-18"
+    },
+    {
+      "id": "p4",
+      "name": "Dewi Lestari",
+      "phone": "6281311223344",
+      "email": "dewi@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_menteng",
+      "district": "Menteng",
+      "city": "Jakarta Pusat",
+      "platform": "TikTok",
+      "joinedDate": "2026-08-02",
+      "dailyContentTarget": 2,
+      "targetCommission": 6000000,
+      "tiktokFollowers": 1100,
+      "shopeeFollowers": 0,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-16"
+    },
+    {
+      "id": "p5",
+      "name": "Fajar Nugraha",
+      "phone": "6281766554433",
+      "email": "fajar@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_danurejan",
+      "district": "Danurejan",
+      "city": "Kota Yogyakarta",
+      "platform": "Shopee",
+      "joinedDate": "2026-08-07",
+      "dailyContentTarget": 2,
+      "targetCommission": 3000000,
+      "tiktokFollowers": 0,
+      "shopeeFollowers": 780,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-18"
+    },
+    {
+      "id": "p6",
+      "name": "Rina Kusumawati",
+      "phone": "6285299887766",
+      "email": "rina@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_ujungpandang",
+      "district": "Ujung Pandang",
+      "city": "Kota Makassar",
+      "platform": "TikTok & Shopee",
+      "joinedDate": "2026-08-04",
+      "dailyContentTarget": 3,
+      "targetCommission": 4500000,
+      "tiktokFollowers": 610,
+      "shopeeFollowers": 450,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-15"
+    },
+    {
+      "id": "p7",
+      "name": "Rizal Prasetyo",
+      "phone": "6287812903456",
+      "email": "rizal@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "active",
+      "locationId": "loc_candisari",
+      "district": "Candisari",
+      "city": "Kota Semarang",
+      "platform": "TikTok",
+      "joinedDate": "2026-08-10",
+      "dailyContentTarget": 2,
+      "targetCommission": 2500000,
+      "tiktokFollowers": 980,
+      "shopeeFollowers": 0,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-19"
+    },
+    {
+      "id": "u_inactive_demo",
+      "name": "Joko (Akun Dinonaktifkan)",
+      "phone": "628999999999",
+      "email": "joko@gmail.com",
+      "password": "password123",
+      "role": "participant",
+      "status": "inactive",
+      "locationId": "loc_baleendah",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "platform": "TikTok",
+      "joinedDate": "2026-08-01",
+      "dailyContentTarget": 3,
+      "targetCommission": 2000000,
+      "isOnboarded": true,
+      "lastReportDate": "2026-08-10"
+    }
+  ],
+  "mentor_assignments": [
+    {
+      "id": "asg_1",
+      "mentorId": "u_mentor1",
+      "locationId": "loc_baleendah",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "status": "active",
+      "startDate": "2026-08-01",
+      "notes": "Pembina Utama Kecamatan",
+      "createdAt": "2026-08-01T08:00:00Z",
+      "updatedAt": "2026-08-01T08:00:00Z"
+    },
+    {
+      "id": "asg_2",
+      "mentorId": "u_mentor1",
+      "locationId": "loc_bdgkulon",
+      "district": "Bandung Kulon",
+      "city": "Kota Bandung",
+      "status": "active",
+      "startDate": "2026-08-05",
+      "notes": "Pembina Pendamping Kecamatan",
+      "createdAt": "2026-08-05T08:00:00Z",
+      "updatedAt": "2026-08-05T08:00:00Z"
+    },
+    {
+      "id": "asg_3",
+      "mentorId": "u_mentor2",
+      "locationId": "loc_baleendah",
+      "district": "Baleendah",
+      "city": "Kab. Bandung",
+      "status": "active",
+      "startDate": "2026-08-01",
+      "notes": "Mentor Konten Shopee",
+      "createdAt": "2026-08-01T08:00:00Z",
+      "updatedAt": "2026-08-01T08:00:00Z"
+    },
+    {
+      "id": "asg_hist1",
+      "mentorId": "u_mentor2",
+      "locationId": "loc_menteng",
+      "district": "Menteng",
+      "city": "Jakarta Pusat",
+      "status": "transferred",
+      "startDate": "2026-06-01",
+      "endDate": "2026-07-31",
+      "notes": "Rotasi penugasan ke Kec. Baleendah",
+      "createdAt": "2026-06-01T08:00:00Z",
+      "updatedAt": "2026-07-31T17:00:00Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_103",
+      "participantId": "p1",
+      "date": "2026-08-19",
+      "createdAt": "2026-08-19T08:00:00Z",
+      "performance": {
+        "tiktokCommission": 450000,
+        "shopeeCommission": 315000,
+        "totalCommission": 765000,
+        "totalOrders": 85,
+        "topContentUrl": "https://tiktok.com/@budi/video/103",
+        "obstacles": "Aman, views VT naik terus."
+      },
+      "contentItems": [
+        {
+          "id": "c101",
+          "platform": "TikTok",
+          "contentUrl": "https://tiktok.com/@budi/video/103",
+          "productName": "Kipas Angin Mini Portable",
+          "contentType": "Review Produk",
+          "viewsCount": 22400
+        },
+        {
+          "id": "c102",
+          "platform": "Shopee",
+          "contentUrl": "https://shopee.co.id/video/s101",
+          "productName": "Tumbler Ergonomis 1L",
+          "contentType": "Soft Selling / Storytelling",
+          "viewsCount": 11800
+        }
+      ]
+    },
+    {
+      "id": "rep_102",
+      "participantId": "p1",
+      "date": "2026-08-18",
+      "createdAt": "2026-08-18T08:00:00Z",
+      "performance": {
+        "tiktokCommission": 380000,
+        "shopeeCommission": 230000,
+        "totalCommission": 610000,
+        "totalOrders": 68,
+        "topContentUrl": "https://tiktok.com/@budi/video/102",
+        "obstacles": "Sedikit keterlambatan re-stock sampel."
+      },
+      "contentItems": [
+        {
+          "id": "c103",
+          "platform": "TikTok",
+          "contentUrl": "https://tiktok.com/@budi/video/102",
+          "productName": "Lampu Tidur Proyektor",
+          "contentType": "Unboxing",
+          "viewsCount": 18900
+        },
+        {
+          "id": "c104",
+          "platform": "Shopee",
+          "contentUrl": "https://shopee.co.id/video/s102",
+          "productName": "Organiser Meja Aesthetic",
+          "contentType": "Edukasi / Tutorial",
+          "viewsCount": 10000
+        }
+      ]
+    },
+    {
+      "id": "rep_101",
+      "participantId": "p1",
+      "date": "2026-08-17",
+      "createdAt": "2026-08-17T08:00:00Z",
+      "performance": {
+        "tiktokCommission": 220000,
+        "shopeeCommission": 160000,
+        "totalCommission": 380000,
+        "totalOrders": 42,
+        "topContentUrl": "https://tiktok.com/@budi/video/101",
+        "obstacles": "Aman"
+      },
+      "contentItems": [
+        {
+          "id": "c105",
+          "platform": "TikTok",
+          "contentUrl": "https://tiktok.com/@budi/video/101",
+          "productName": "Botol Minum Tumbler",
+          "contentType": "Review Produk",
+          "viewsCount": 15400
+        }
+      ]
+    },
+    {
+      "id": "rep_202",
+      "participantId": "p2",
+      "date": "2026-08-19",
+      "createdAt": "2026-08-19T09:00:00Z",
+      "performance": {
+        "tiktokCommission": 0,
+        "shopeeCommission": 390000,
+        "totalCommission": 390000,
+        "totalOrders": 31,
+        "topContentUrl": "https://shopee.co.id/video/202",
+        "obstacles": "Aman, pakai ringlight baru."
+      },
+      "contentItems": [
+        {
+          "id": "c201",
+          "platform": "Shopee",
+          "contentUrl": "https://shopee.co.id/video/202",
+          "productName": "Hijab Pashmina Silk",
+          "contentType": "Review Produk",
+          "viewsCount": 14200
+        }
+      ]
+    },
+    {
+      "id": "rep_301",
+      "participantId": "p3",
+      "date": "2026-08-18",
+      "createdAt": "2026-08-18T10:00:00Z",
+      "performance": {
+        "tiktokCommission": 15000,
+        "shopeeCommission": 20000,
+        "totalCommission": 35000,
+        "totalOrders": 2,
+        "topContentUrl": "https://tiktok.com/@andi/video/301",
+        "obstacles": "Kena copyright sound musik di TikTok, views kena pembatasan."
+      },
+      "contentItems": [
+        {
+          "id": "c301",
+          "platform": "TikTok",
+          "contentUrl": "https://tiktok.com/@andi/video/301",
+          "productName": "Headset TWS Bluetooth",
+          "contentType": "Komparasi / Live",
+          "viewsCount": 1200
+        }
+      ]
+    },
+    {
+      "id": "rep_401",
+      "participantId": "p4",
+      "date": "2026-08-16",
+      "createdAt": "2026-08-16T11:00:00Z",
+      "performance": {
+        "tiktokCommission": 0,
+        "shopeeCommission": 0,
+        "totalCommission": 0,
+        "totalOrders": 0,
+        "topContentUrl": "https://tiktok.com/@dewi/video/401",
+        "obstacles": "Bingung membuat hook 3 detik pertama."
+      },
+      "contentItems": [
+        {
+          "id": "c401",
+          "platform": "TikTok",
+          "contentUrl": "https://tiktok.com/@dewi/video/401",
+          "productName": "Skincare Brightening Serum",
+          "contentType": "Edukasi / Tutorial",
+          "viewsCount": 650
+        }
+      ]
+    },
+    {
+      "id": "rep_501",
+      "participantId": "p5",
+      "date": "2026-08-18",
+      "createdAt": "2026-08-18T12:00:00Z",
+      "performance": {
+        "tiktokCommission": 0,
+        "shopeeCommission": 48000,
+        "totalCommission": 48000,
+        "totalOrders": 4,
+        "topContentUrl": "https://shopee.co.id/video/501",
+        "obstacles": "Kehabisan ide script konversi aksesoris mobil."
+      },
+      "contentItems": [
+        {
+          "id": "c501",
+          "platform": "Shopee",
+          "contentUrl": "https://shopee.co.id/video/501",
+          "productName": "Holder HP Mobil Automatic",
+          "contentType": "Review Produk",
+          "viewsCount": 2100
+        }
+      ]
+    },
+    {
+      "id": "rep_701",
+      "participantId": "p7",
+      "date": "2026-08-19",
+      "createdAt": "2026-08-19T10:00:00Z",
+      "performance": {
+        "tiktokCommission": 198000,
+        "shopeeCommission": 0,
+        "totalCommission": 198000,
+        "totalOrders": 22,
+        "topContentUrl": "https://tiktok.com/@rizal/video/701",
+        "obstacles": "Tidak ada kendala, penonton antusias."
+      },
+      "contentItems": [
+        {
+          "id": "c701",
+          "platform": "TikTok",
+          "contentUrl": "https://tiktok.com/@rizal/video/701",
+          "productName": "T-Shirt Oversize Cotton Combed",
+          "contentType": "Soft Selling / Storytelling",
+          "viewsCount": 9800
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat_1",
+      "title": "Formula Hook 3 Detik Pertama FYP TikTok",
+      "description": "Panduan menyusun kalimat pembuka (Visual + Text + Sound) menghentikan scroll audiens dalam 3 detik.",
+      "platform": "TikTok",
+      "category": "Strategi Hook",
+      "url": "https://rumahaffiliate.id/materi/hook-3-detik-fyp",
+      "label": "TikTok • Strategi Hook",
+      "status": "ACTIVE",
+      "featured": true,
+      "sortOrder": 1,
+      "targetAudience": "Semua Peserta",
+      "clicksCount": 142,
+      "createdAt": "2026-08-20T10:00:00Z",
+      "updatedAt": "2026-08-25T14:00:00Z",
+      "createdBy": "Super Admin"
+    },
+    {
+      "id": "mat_2",
+      "title": "Shopee Video Mastery: Trik Banjir Komisi",
+      "description": "Trik menyematkan keranjang oranye pada Shopee Video dan memilih produk komisi tinggi XTRA.",
+      "url": "https://rumahaffiliate.id/materi/shopee-video-mastery",
+      "label": "Shopee • Shopee Video",
+      "platform": "Shopee",
+      "category": "Script & Content",
+      "status": "ACTIVE",
+      "featured": true,
+      "sortOrder": 2,
+      "targetAudience": "Semua Peserta",
+      "clicksCount": 98,
+      "createdAt": "2026-08-21T11:00:00Z",
+      "updatedAt": "2026-08-25T14:00:00Z",
+      "createdBy": "Super Admin"
+    },
+    {
+      "id": "mat_3",
+      "title": "Template Skrip Soft Selling Product Home & Living",
+      "description": "Struktur skrip Storytelling: Problem -> Pain Point -> Solusi Produk -> CTA Keranjang.",
+      "url": "https://rumahaffiliate.id/materi/template-skrip-softsell",
+      "label": "Umum • Script & Content",
+      "platform": "Umum",
+      "category": "Script & Content",
+      "status": "ACTIVE",
+      "featured": false,
+      "sortOrder": 3,
+      "targetAudience": "Semua Peserta",
+      "clicksCount": 75,
+      "createdAt": "2026-08-22T09:00:00Z",
+      "updatedAt": "2026-08-25T14:00:00Z",
+      "createdBy": "Super Admin"
+    },
+    {
+      "id": "mat_4",
+      "title": "Mengatasi Views Dropping & Copyright Sound Restriksi",
+      "description": "Langkah audit akun: Cara ganti commercial audio, cek kesehatan akun, dan jadwal posting.",
+      "url": "https://rumahaffiliate.id/materi/mengatasi-views-drop",
+      "label": "TikTok • Mindset & Tips",
+      "platform": "TikTok",
+      "category": "Mindset & Tips",
+      "status": "ACTIVE",
+      "featured": false,
+      "sortOrder": 4,
+      "targetAudience": "Semua Peserta",
+      "clicksCount": 110,
+      "createdAt": "2026-08-23T15:00:00Z",
+      "updatedAt": "2026-08-25T14:00:00Z",
+      "createdBy": "Super Admin"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "audit_1",
+      "actorId": "u_admin",
+      "actorName": "Super Admin",
+      "actorRole": "admin",
+      "action": "APPROVE_MENTOR",
+      "targetUserId": "u_mentor_unassigned",
+      "targetUserName": "Dewi Anggraeni",
+      "targetUserRole": "mentor",
+      "details": "Menyetujui pendaftaran mentor Dewi Anggraeni (Status: APPROVED_UNASSIGNED)",
+      "timestamp": "2026-08-26T08:00:00Z"
+    },
+    {
+      "id": "audit_2",
+      "actorId": "u_admin",
+      "actorName": "Super Admin",
+      "actorRole": "admin",
+      "action": "ASSIGN_MENTOR",
+      "targetUserId": "u_mentor1",
+      "targetUserName": "Hendra Setiawan",
+      "targetUserRole": "mentor",
+      "details": "Menugaskan mentor Hendra Setiawan ke wilayah Kec. Baleendah & Kec. Bandung Kulon",
+      "timestamp": "2026-08-25T09:00:00Z"
+    }
+  ]
+}
